@@ -1,8 +1,8 @@
 # 👋 Welcome to Simone Renzi's GitHub
 
-**Engineer • Entrepreneur • Classical Pianist**
+**Software Developer • Founder • Classical Pianist**
 
-Simone Renzi is an Italian engineer, software architect, and founder of [RENOR & Partners Srl](https://renor.it), a consultancy specialized in automation, AI-powered tools, and secure, scalable digital infrastructures.
+Simone Renzi is a software developer and architect with a degree in Computer and Automation Engineering. He founded [RENOR & Partners](https://renor.it/), an independent software development and technology consultancy.
 
 With over 20 years of experience, Simone designs and builds systems that combine technical precision with long-term sustainability.  
 His expertise spans applied AI, cloud-native architecture, business process automation, intelligent data workflows, and embedded IoT prototyping (Raspberry Pi and sensor networks).
@@ -15,7 +15,7 @@ His expertise spans applied AI, cloud-native architecture, business process auto
 |--------|------|
 | 🔧 `HR24.ai` – AI-enhanced recruiting automation platform | [![Visit](https://img.shields.io/badge/Visit%20Now-hr24.ai-65b743?style=for-the-badge)](https://hr24.ai) |
 | 🧾 `Paghe.ai` – Automated payroll engine for SME and enterprise | [![Visit](https://img.shields.io/badge/Visit%20Now-paghe.ai-65b743?style=for-the-badge)](https://paghe.ai) |
-| 🧠 `FNS` – Lightweight neural network simulator (featured in *Scientific Reports*) | [![Visit](https://img.shields.io/badge/Visit%20Now-fnsneuralsimulator.org-65b743?style=for-the-badge)](https://www.fnsneuralsimulator.org/) |
+| 🧠 `FNS` – Web development contribution acknowledged in [*Scientific Reports*](https://doi.org/10.1038/s41598-021-91513-8) | [![Visit](https://img.shields.io/badge/Visit%20Now-fnsneuralsimulator.org-65b743?style=for-the-badge)](https://www.fnsneuralsimulator.org/) |
 | 🌾 `SpectraScan Gluten` – NIR-based portable gluten detection system | [![Visit](https://img.shields.io/badge/Visit%20Now-renor.it-65b743?style=for-the-badge)](https://renor.it/spectrascan-gluten-il-rilevatore-tascabile-di-glutine-per-celiaci/) |
 | 📍 `Yooth` – Geolocated hyperlocal social platform for nightlife | [![Visit](https://img.shields.io/badge/Visit%20Now-yooth.it-65b743?style=for-the-badge)](https://yooth.it) |
 
